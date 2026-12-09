@@ -1,20 +1,20 @@
 {
-  "name": "aws_cost_calculator_cli",
-  "package": "aws-cost-calculator-cli",
-  "version": "1.0.0",
-  "title": "مكتبة aws_cost_calculator_cli — مكتبة cost_calculator للغة APL للغة APL",
-  "description": "مكتبة cost_calculator للغة APL. كلمات عربية للغة APL تلف حزمة cost_calculator.",
-  "entry": "aws_cost_calculator_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aws-cost-calculator-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aws_cost_calculator_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aws_cost_calculator_cli"
+ "name": "aws_cost_calculator_cli",
+ "package": "aws-cost-calculator-cli",
+ "version": "1.0.0",
+ "title": "مكتبة aws_cost_calculator_cli للغة APL",
+ "description": "مكتبة cost_calculator للغة APL. كلمات عربية للغة APL تلف حزمة cost_calculator.",
+ "entry": "aws_cost_calculator_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aws-cost-calculator-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aws_cost_calculator_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aws_cost_calculator_cli"
 }
